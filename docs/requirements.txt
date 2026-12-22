@@ -1,6 +1,6 @@
 sphinx==8.0.2
 furo==2024.8.6
-docutils==0.20.1
+docutils==0.23.1
 toml==0.10.2
 sphinxcontrib-video==0.4.1
 git+https://github.com/brentyi/sphinxcontrib-programoutput.git
